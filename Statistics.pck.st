@@ -37,14 +37,14 @@ Histogram class
 	instanceVariableNames: ''!
 
 
-!UnitaryMonotonicMap commentStamp: '<historical>' prior: 0!
+!UnitaryMonotonicMap commentStamp: '<historical>'!
 We need a better name for this!!
 My instances are continuous monotonic increasing functions. Domain is [0..1]. Function values are also in [0..1]. f(0) = 0. f(1) = 1. They have inverse, and the inverse has the same properties.!
 
-!StatisticsTest commentStamp: '<historical>' prior: 0!
+!StatisticsTest commentStamp: '<historical>'!
 Test statistics in Collection, Matrix and Histogram hierarchies. (This includes FloatMatrix, FloatImage, FloatArray, etc).!
 
-!Histogram commentStamp: '<historical>' prior: 0!
+!Histogram commentStamp: '<historical>'!
 Histograms to be used for statistical purposes. Useful, for example, for many image processing algorithms. See http://en.wikipedia.org/wiki/Histogram .
 Counts are currently held in a WordArray, and limited to about 4 billion counts (32 bit unsigned integers)
 

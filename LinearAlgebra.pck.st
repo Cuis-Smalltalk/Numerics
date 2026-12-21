@@ -75,12 +75,12 @@ IntegerMatrix class
 	instanceVariableNames: ''!
 
 
-!NumericalMatrix commentStamp: 'jmv 7/19/2012 11:52' prior: 0!
+!NumericalMatrix commentStamp: 'jmv 7/19/2012 11:52'!
 My instances are m x n matrices, where m is the height and n the width. A matrix is a kind of 2-d array. A Matrix whose width is 1 is called a "Column Vector". A Matrix whose height is 1 is called a "Row Vector".
 
 My instances can hold elements of any kind, but include some methods that assume that the elements understand arithmetic operations. These are useful for Matrices whose elements are Fractions, LargeIntegers, Matrices and Vectors (column or row Matrices). They are also suitable for Complex numbers, but in such cases, an alternative is to use different FloatMatrices for Real and Imaginary parts.!
 
-!ByteMatrix commentStamp: '<historical>' prior: 0!
+!ByteMatrix commentStamp: '<historical>'!
 Elements are integers between 0 and 255, i.e. bytes.
 
 ByteMatrix fromArrayOfArrays: #(
@@ -88,7 +88,7 @@ ByteMatrix fromArrayOfArrays: #(
 	#[ 4 	127 	128 	]
 	#[ 1 	254	3 		])!
 
-!DoubleByteMatrix commentStamp: 'jmv 7/9/2024 19:21:00' prior: 0!
+!DoubleByteMatrix commentStamp: 'jmv 7/9/2024 19:21:00'!
 Elements are integers between 0 and 65535, i.e. unsigned 16-bit words.
 
 DoubleByteMatrix fromArrayOfArrays: #(
@@ -97,13 +97,13 @@ DoubleByteMatrix fromArrayOfArrays: #(
 	#( 32768 		254		32767 ))
 !
 
-!FloatMatrix commentStamp: '<historical>' prior: 0!
+!FloatMatrix commentStamp: '<historical>'!
 My instances are m x n matrices of Float values, where m is the height and n the width. Suitable for LinearAlgebra and SignalProcessing suff, among many other possible applications. It is possible to build VM plugins for fast processing.!
 
-!FloatBandMatrix commentStamp: '<historical>' prior: 0!
+!FloatBandMatrix commentStamp: '<historical>'!
 My instances can have non-zero values only in the diagonal, and a band of certain width around it. Save space.!
 
-!IntegerMatrix commentStamp: '<historical>' prior: 0!
+!IntegerMatrix commentStamp: '<historical>'!
 Elements are integers between -16r80000000 and 16r7FFFFFFF, i.e. signed 32-bit words.
 
 IntegerMatrix fromArrayOfArrays: {
