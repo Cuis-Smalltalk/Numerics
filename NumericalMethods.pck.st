@@ -15,7 +15,7 @@ NelderMeadMethod class
 	instanceVariableNames: ''!
 
 
-!NelderMeadMethod commentStamp: 'jmv 10/13/2017 12:32:23' prior: 0!
+!NelderMeadMethod commentStamp: 'jmv 10/13/2017 12:32:23'!
 The Nelder-Mead method or downhill simplex method or amoeba method is a commonly applied numerical method used to find the minimum or maximum of an objective function in a multidimensional space. It is applied to nonlinear optimization problems for which derivatives may not be known.
 
 See https://en.wikipedia.org/wiki/Nelder-Mead_method

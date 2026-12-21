@@ -39,7 +39,7 @@ FWT class
 	instanceVariableNames: ''!
 
 
-!WaveletCodec commentStamp: '<historical>' prior: 0!
+!WaveletCodec commentStamp: '<historical>'!
 The Wavelet codec performs a wavelet transform on the original data.  It then achieves its compression by thresholding the transformed data, converting all values below a given magnitude to zero, and then run-coding the resulting data.  The run-coding provides automatic variable compression depending on the parameters chosen.
 
 As is, this codec achieves reasonable reproduction at 10:1 compression, although the quality from the GSMCodec is definitely better.  I feel that the quality would be comparable if uLaw scaling were introduced prior to thresholding.
@@ -65,14 +65,14 @@ The specific format for an encoded buffer is as follows:
 			112-127:	a run of (N-112)*256 + nextByte + 1 consecutive 0's;
 			128-255:	a 15-bit signed value = (N*256 + nextByte) - 32768 - 16384.!
 
-!FFT commentStamp: '<historical>' prior: 0!
+!FFT commentStamp: '<historical>'!
 This class implements the Fast Fourier Transform roughly as described on page 367
 of "Theory and Application of Digital Signal Processing" by Rabiner and Gold.
 Each instance caches tables used for transforming a given size (n = 2^nu samples) of data.
 
 It would have been cleaner using complex numbers, but often the data is all real.!
 
-!FWT commentStamp: '<historical>' prior: 0!
+!FWT commentStamp: '<historical>'!
 This class implements the Fast Wavelet Transform.  It follows Mac Cody's article in Dr. Dobb's Journal, April 1992.  See also... 
 	http://www.dfw.net/~mcody/fwt/fwt.html
 

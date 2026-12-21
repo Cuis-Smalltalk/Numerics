@@ -95,28 +95,28 @@ Float64Vector4 class
 	instanceVariableNames: ''!
 
 
-!Float32Matrix3x3 commentStamp: '<historical>' prior: 0!
+!Float32Matrix3x3 commentStamp: '<historical>'!
 I represent a 3x3 matrix for linear transformations (rotation and scale, maybe also skew) commonly used in 3D computer graphics.
 Based on Float64Matrix3x3, but 32 bits.!
 
-!Float32Vector3 commentStamp: '<historical>' prior: 0!
+!Float32Vector3 commentStamp: '<historical>'!
 I represent simple (x, y, z) 3D Cartesian coordinates with 32-bit Float precision.
 Based on Float64Vector3!
 
-!Float64Color4 commentStamp: '<historical>' prior: 0!
+!Float64Color4 commentStamp: '<historical>'!
 I represent an RGBA color value in floating point format. I am used during the lighting and shading computations.
 A copy of B3DColor4 (from Balloon3D-Math), but with 64 bit Float elements (instead of 32 bit Float).!
 
-!Float64Matrix3x3 commentStamp: '<historical>' prior: 0!
+!Float64Matrix3x3 commentStamp: '<historical>'!
 I represent a 3x3 matrix for linear transformations (rotation and scale, maybe also skew) commonly used in 3D computer graphics.
 Based on Float64Matrix4x4, but without a displacement.
 Currently pretty bare bones. If more stuff from FloatMatrix4x4 is needed, consider making FloatMatrix4x4 a subclass of us, or maybe add a common subclass, to avoid code duplication.!
 
-!Float64Matrix4x4 commentStamp: '<historical>' prior: 0!
+!Float64Matrix4x4 commentStamp: '<historical>'!
 I represent a general 4x4 transformation matrix commonly used in computer graphics.
 A copy of B3DMatrix4x4 (from Balloon3D-Math), but with 64 bit Float elements (instead of 32 bit Float).!
 
-!Float64Quaternion commentStamp: 'jmv 10/11/2016 10:41:38' prior: 0!
+!Float64Quaternion commentStamp: 'jmv 10/11/2016 10:41:38'!
 I represent general 3d rotations by using Unit-Quaternions. Unit-Quaternions are one of the best available representation for rotations in computer graphics because they provide an easy way of doing arithmetic with them and also because they allow us to use spherical linear interpolation (so-called "slerps") of rotations.
 
 Indexed Variables:
@@ -141,15 +141,15 @@ The attitude is usually specified as "Inertial to Body" or "ECEF to Body" meanin
 If what we want is to convert a direction or point in ECEF coordinates to Body coordinates, then the rotation is the reverse of the required to convert the axes.
 See #rotate:, #bodyToInertial: and #inertialToBody:!
 
-!Float64Vector2 commentStamp: '<historical>' prior: 0!
+!Float64Vector2 commentStamp: '<historical>'!
 I represent simple (x, y) 2D Cartesian coordinates with 64-bit Float (a.k.a. double) precision.
 Based on B3DVector2 (from Balloon3D-Math), but with 64 bit Float elements (instead of 32 bit Float).!
 
-!Float64Vector3 commentStamp: '<historical>' prior: 0!
+!Float64Vector3 commentStamp: '<historical>'!
 I represent simple (x, y, z) 3D Cartesian coordinates with 64-bit Float (a.k.a. double) precision.
 Based on B3DVector3 (from Balloon3D-Math), but with 64 bit Float elements (instead of 32 bit Float).!
 
-!Float64Vector4 commentStamp: '<historical>' prior: 0!
+!Float64Vector4 commentStamp: '<historical>'!
 I represent 3D points in homogenous coordinates.
 A copy of B3DVector4 (from Balloon3D-Math), but with 64 bit Float elements (instead of 32 bit Float).!
 

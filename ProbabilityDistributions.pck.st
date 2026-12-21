@@ -42,17 +42,17 @@ RayleighProbabilityDistribution class
 	instanceVariableNames: ''!
 
 
-!ProbabilityDistribution commentStamp: '<historical>' prior: 0!
+!ProbabilityDistribution commentStamp: '<historical>'!
 ProbabilityDistributions can also generate random numbers!
 
-!ExponentialProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:18' prior: 0!
+!ExponentialProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:18'!
 | r h |
 r _ ExponentialProbabilityDistribution lambda: 3.
 h _ Histogram binCount: 500 minValue: 0 maxValue: 120.
 100000 timesRepeat: [ h addValue: r nextRandomNumber ].
 h plot.!
 
-!NormalProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:19' prior: 0!
+!NormalProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:19'!
 | r h |
 r _ NormalProbabilityDistribution new.
 h _ Histogram binCount: 500 minValue: -5 maxValue: 5.
@@ -65,7 +65,7 @@ h _ Histogram binCount: 500 minValue: -5 maxValue: 5.
 100000 timesRepeat: [ h addValue: r nextRandomNumber  ].
 h plot.!
 
-!RayleighProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:22' prior: 0!
+!RayleighProbabilityDistribution commentStamp: 'jmv 4/6/2015 12:22'!
 | r h |
 r _ RayleighProbabilityDistribution sigma: 3.
 h _ Histogram binCount: 500 minValue: 0 maxValue: 20.

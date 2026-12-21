@@ -156,7 +156,7 @@ FloatImageTest class
 	instanceVariableNames: ''!
 
 
-!FloatImage commentStamp: '<historical>' prior: 0!
+!FloatImage commentStamp: '<historical>'!
 My instances are 1-band images suitable for Image Processing algorithms. Pixel values are 32-bit Float.
 
 A glimpse of the things you can do:
@@ -172,29 +172,29 @@ A glimpse of the things you can do:
 	diff histogram plot.
 !
 
-!ConvolutionKernel commentStamp: 'jmv 6/27/2018 16:01:07' prior: 0!
+!ConvolutionKernel commentStamp: 'jmv 6/27/2018 16:01:07'!
 A ConvolutionKernel is a relatively small image with odd size in both directions. It is used to hold a PSF or a filter, and applied with convolution operations.
 
 The sum of all elemente is 1.0
 
 The origin (usually the largest element) is at the center. If used for CircularConvolution, adjustments are done as required.!
 
-!IrregularSampledImage commentStamp: '<historical>' prior: 0!
+!IrregularSampledImage commentStamp: '<historical>'!
 Some real, known, pixels are added one by one (pixel position is usually random). At any point, all the other pixels can quickly be interpolated.
 Allows for progressive reconstruction, with higher quality, as new data is available.
 Can compute Digital Voronoi diagrams and Digital Delaunay Triangulation.!
 
-!ComplexImage commentStamp: '<historical>' prior: 0!
+!ComplexImage commentStamp: '<historical>'!
 My instances hold a real part and an imaginary part, which are FloatImage(s).!
 
-!MultiBandImage commentStamp: 'jmv 7/23/2012 09:01' prior: 0!
+!MultiBandImage commentStamp: 'jmv 7/23/2012 09:01'!
 a Multi Band Image is composed of several Single Band Images.
 
 Each band can be used for a different spectral band (as in RGB color images, and multispectral and hyperspectral images). But a band can also mean panchromatic (black and white), opacity (translucent images), derived data such as image classification, or even extra data attached to each pixel by some user or application.
 
 Each band can have a name (a Symbol) used to access it. It can also include a description, and maybe some arbitrary object for app-defined data.!
 
-!GeneralizedInterpolatingImage commentStamp: '<historical>' prior: 0!
+!GeneralizedInterpolatingImage commentStamp: '<historical>'!
 A kind of FloatImage that can interpolate values at any Float position (inside its bounds). Allows for "Generalized Interpolation" as described in:
 	P. Thevenaz, T. Blu, M. Unser, "Interpolation Revisited,"
 	IEEE Transactions on Medical Imaging,
@@ -204,7 +204,7 @@ Available at: http://bigwww.epfl.ch/thevenaz/interpolation/
 The basic idea is to use non-interpolating functions, meaning that instead of image samples, we store some pre-processed coefficients.
 Subclasses implement specific pre-processing and interpolation.!
 
-!BSplineInterpolatingImage commentStamp: '<historical>' prior: 0!
+!BSplineInterpolatingImage commentStamp: '<historical>'!
 Cubic B-Spline Image Interpolation. Based on:
 	P. Thevenaz, T. Blu, M. Unser,
 	"Interpolation Revisited,"
@@ -217,7 +217,7 @@ The original C code does mirroring at the bounds. This version extends the edge 
 
 The original image was to be evaluated at integer indexes in (1 to: width) x (1 to height). My instance can be evaluated at any Float coordinates in (0.5 to: width+0.5) x (0.5 to: height+0.5). This is good for image zooming with proper bounds. See AffineTransformation>>#forImageZoom:!
 
-!ShiftedLinearInterpolatingImage commentStamp: 'jmv 4/16/2013 13:40' prior: 0!
+!ShiftedLinearInterpolatingImage commentStamp: 'jmv 4/16/2013 13:40'!
 Shifted Linear Image Interpolation. Based on:
  	T. Blu, P. Thevenaz, M. Unser,
 	"Linear Interpolation Revitalized,"
@@ -235,7 +235,7 @@ Warning - Notes
 
 3) Successive interpolations are not really stable. The image value at the neighbourhood of some points seems to diverge to positive infinity, and for others, to negative infinity. This effect is even visible at the great Java demo at http://bigwww.epfl.ch/demo/jshiftlinear/start.php , if one choses 7 iterations. See FloatImage>>#testRotations .!
 
-!AccumulatedImageHistogram commentStamp: 'jmv 6/4/2015 10:17' prior: 0!
+!AccumulatedImageHistogram commentStamp: 'jmv 6/4/2015 10:17'!
 Used by Histogram Equalization.
 
 ======================================================
@@ -243,7 +243,7 @@ ImageHistogram, ImageHistogram2, ImageHistogram3, AccumulatedImageHistogram
 are now obsolete. They have been superseded by Histogram and UnitaryMonotonicMap
 ======================================================!
 
-!ImageHistogram commentStamp: 'jmv 6/4/2015 10:16' prior: 0!
+!ImageHistogram commentStamp: 'jmv 6/4/2015 10:16'!
 An ImageHistogram records the number of pixels in an image for each pixel value (actually for a number of pixel value intervals).
 
 See ImageHistogram2 for a possibly better approach.
@@ -275,7 +275,7 @@ ImageHistogram, ImageHistogram2, ImageHistogram3, AccumulatedImageHistogram
 are now obsolete. They have been superseded by Histogram and UnitaryMonotonicMap
 ======================================================!
 
-!ImageHistogram2 commentStamp: 'jmv 6/4/2015 10:16' prior: 0!
+!ImageHistogram2 commentStamp: 'jmv 6/4/2015 10:16'!
 An ImageHistogram2 is a kind of image histogram, but it doesn't record exact pixel counts. They are especially useful for images with Float values, or when using significantly less histogram bins than pixel values.
 
 Pixel values are assumed to lie in the [0.0 .. 1.0] interval. Being N the size of the tallies array, there are N slots. centered at values 0.0, 1/(N-1), 2/(N-1), ..., 1.0. A pixel with value exactly k/(N-1) will add 1.0 to the correspoinding tally. A pixel with value z such that k / (N-1) < z < (k+1) / (N-1) will contribute to 2 tallies, in inverse proportion to the distance to each of them.
@@ -289,7 +289,7 @@ ImageHistogram, ImageHistogram2, ImageHistogram3, AccumulatedImageHistogram
 are now obsolete. They have been superseded by Histogram and UnitaryMonotonicMap
 ======================================================!
 
-!ImageHistogram3 commentStamp: 'jmv 6/4/2015 10:16' prior: 0!
+!ImageHistogram3 commentStamp: 'jmv 6/4/2015 10:16'!
 An ImageHistogram3 is a kind of image histogram, but it doesn't record exact pixel counts. They are especially useful for images with Float values, or when using significantly less histogram bins than pixel values.
 
 Pixel values are assumed to lie in the [0.0 .. 1.0] interval. Being N the size of the tallies array, there are N slots or bins of equal width that span that interval. For example, for 5 bins:
@@ -311,7 +311,7 @@ ImageHistogram, ImageHistogram2, ImageHistogram3, AccumulatedImageHistogram
 are now obsolete. They have been superseded by Histogram and UnitaryMonotonicMap
 ======================================================!
 
-!FFT2D commentStamp: '<historical>' prior: 0!
+!FFT2D commentStamp: '<historical>'!
 My instances provide for 2D FFT on FloatMatrix'es and FloatImages. I rely on FFT for succesive transform by rows and by columns.!
 
 !FloatImage methodsFor: 'arithmetic-answer new' stamp: 'jmv 5/Jul/2018 07:27:09'!
